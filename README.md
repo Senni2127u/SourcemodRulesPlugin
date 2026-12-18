@@ -2,7 +2,7 @@
 
 A small SourceMod plugin for Team Fortress 2 that shows your server's rules in an in-game menu when a player types `!rules` or `/rules` in chat.
 
-- Rules are read from a plain text file, so you can change them without recompiling.
+- Rules are read from a plain text file, so you can change them without recompiling and can be seen with cl_disablehtmlmotd enabled.
 - Any rule can have a longer explanation. Rules that have one get an **"Explain rule N"** button in the menu.
 - Long text is word-wrapped automatically (TF2's menus don't wrap on their own, so long lines would otherwise run off the screen).
 - Long rule lists and long explanations are split into pages with Next / Previous buttons.
